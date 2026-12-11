@@ -354,11 +354,11 @@ Through this project, I practiced:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Your Name** THEJESWARAN M
 
 Java Developer | AI & ML Student
 
-GitHub: [https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+GitHub: [https://github.com/YOUR-USERNAME](https://github.com/Teja-da777)
 
 ---
 

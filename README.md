@@ -4,9 +4,9 @@ A beginner-friendly console-based expense tracker built with Java.
 
 # 💰 Smart Expense Tracker
 
-\<p align="center">   \<b>A Java-Based Personal Expense Management System\</b> \</p>
+<p align="center">   <b>A Java-Based Personal Expense Management System</b> </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-Beginner--Intermediate-green?style=for-the-badge](https://img.shields.io/badge/Project-Beginner--Intermediate-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" /> \</p>
+<p align="center">   <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" alt="Java" />   <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" alt="Version" />   <img src="https://img.shields.io/badge/Project-Beginner--Intermediate-green?style=for-the-badge" alt="Project Level" />   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Status" /> </p>
 
 ## 📌 About the Project
 
